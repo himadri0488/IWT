@@ -1,0 +1,125 @@
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal - Himadri</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-dark text-white d-flex flex-column min-vh-100">
+
+    <!-- Responsive Bootstrap Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-danger px-3">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#" style="color: #f472b6;">Student Portal</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portalNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="portalNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="#profile">Profile</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#query">Help Desk</a></li>
+                </ul>
+                <span class="badge rounded-pill px-3 py-2" style="background-color: #db2777;">
+                    Himadri | 2610990488 | G8
+                </span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Grid -->
+    <main class="container-fluid flex-grow-1 p-4">
+        <div class="row g-4">
+
+            <!-- Profile Card -->
+            <div id="profile" class="col-12 col-md-4">
+                <div class="card h-100 text-white border-danger" style="background-color: #1c1c21;">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold mb-3" style="color: #f9a8d4;">Student Profile</h5>
+                        <p class="card-text mb-2"><strong>Name:</strong> Himadri</p>
+                        <p class="card-text mb-2"><strong>Roll No.:</strong> 2610990488</p>
+                        <p class="card-text mb-3"><strong>Semester &amp; Group:</strong> 1st Sem, Group G8</p>
+                        <a href="#courses" class="btn btn-sm fw-bold text-white" style="background-color: #db2777;">View Subjects</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course Cards Grid -->
+            <div id="courses" class="col-12 col-md-8">
+                <div class="row g-3 h-100">
+                    <div class="col-12 col-sm-6">
+                        <div class="card h-100 text-white border-danger" style="background-color: #1c1c21;">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <h5 class="card-title fw-bold" style="color: #f9a8d4;">Web Technologies (IWT)</h5>
+                                    <p class="card-text small text-light">HTML5, CSS3 selectors, Flexbox, responsiveness, and Bootstrap layouts.</p>
+                                </div>
+                                <button type="button" class="btn btn-outline-light btn-sm mt-3">Lab Manual</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6">
+                        <div class="card h-100 text-white border-danger" style="background-color: #1c1c21;">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <div>
+                                    <h5 class="card-title fw-bold" style="color: #f9a8d4;">Programming in C (SPC)</h5>
+                                    <p class="card-text small text-light">Control statements, loops, arrays, functions, and practical file programs.</p>
+                                </div>
+                                <button type="button" class="btn btn-outline-light btn-sm mt-3">Code Practice</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bootstrap Form Section -->
+            <div id="query" class="col-12">
+                <div class="card text-white border-danger" style="background-color: #1c1c21;">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold mb-3" style="color: #f9a8d4;">Submit Lab Query</h5>
+                        <form class="row g-3">
+                            <div class="col-12 col-md-4">
+                                <label class="form-label">Student Name</label>
+                                <input type="text" class="form-control bg-dark text-white border-secondary" value="Himadri">
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <label class="form-label">Roll Number</label>
+                                <input type="text" class="form-control bg-dark text-white border-secondary" value="2610990488">
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <label class="form-label">Subject</label>
+                                <select class="form-select bg-dark text-white border-secondary">
+                                    <option selected>IWT (Web Technologies)</option>
+                                    <option>SPC (C Programming)</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">Message / Doubt</label>
+                                <textarea class="form-control bg-dark text-white border-secondary" rows="2" placeholder="Enter your lab query..."></textarea>
+                            </div>
+                            <div class="col-12 d-flex gap-2">
+                                <button type="submit" class="btn fw-bold text-white" style="background-color: #db2777;">Submit Query</button>
+                                <button type="reset" class="btn btn-secondary">Clear</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Full-Width Footer -->
+    <footer class="bg-black text-center py-3 px-4 border-top border-danger small" style="color: #f9a8d4;">
+        Himadri | Roll No.: 2610990488 | Group G8 • 1st Semester Student Portal
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle for Navbar Toggler -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
