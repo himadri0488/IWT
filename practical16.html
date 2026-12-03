@@ -1,0 +1,208 @@
+Develop any webpage with pseudo-classes and pseudo-elements. Use pseudoelements ::before and ::after to insert decorative or functional content without modify html.
+Program:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pseudo-Classes & Pseudo-Elements - Himadri</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #111111;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background-color: #000000;
+            border-bottom: 2px solid #ec4899;
+            padding: 18px 25px;
+            text-align: center;
+        }
+
+        /* Pseudo-elements ::before and ::after on heading */
+        header h1 {
+            color: #f472b6;
+            font-size: 24px;
+            margin-bottom: 6px;
+        }
+
+        header h1::before {
+            content: "★ ";
+            color: #fbcfe8;
+        }
+
+        header h1::after {
+            content: " ★";
+            color: #fbcfe8;
+        }
+
+        header p {
+            color: #fbcfe8;
+            font-size: 14px;
+        }
+
+        main {
+            flex: 1;
+            padding: 25px;
+            width: 100%;
+        }
+
+        .card {
+            background-color: #1c1c21;
+            border: 1px solid #ec4899;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .card h2 {
+            color: #f9a8d4;
+            font-size: 18px;
+            margin-bottom: 12px;
+        }
+
+        /* Pseudo-element ::first-letter */
+        .intro::first-letter {
+            font-size: 26px;
+            font-weight: bold;
+            color: #ec4899;
+        }
+
+        .intro {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #e5e7eb;
+        }
+
+        /* List items with ::before, ::after, and :hover */
+        ul {
+            list-style: none;
+            margin-top: 8px;
+        }
+
+        li {
+            padding: 10px 12px;
+            margin-bottom: 8px;
+            background-color: #27272a;
+            border-left: 3px solid #ec4899;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        li:hover {
+            background-color: #32242d;
+        }
+
+        li::before {
+            content: "✔ ";
+            color: #f472b6;
+            font-weight: bold;
+        }
+
+        li.important::after {
+            content: " [NEW]";
+            color: #111111;
+            background-color: #f472b6;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 2px 6px;
+            margin-left: 8px;
+            border-radius: 3px;
+        }
+
+        /* Pseudo-classes :focus and :hover on form controls */
+        .form-row {
+            margin-top: 12px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        input {
+            padding: 9px 12px;
+            border: 1.5px solid #52525b;
+            background-color: #111111;
+            color: #ffffff;
+            border-radius: 4px;
+            outline: none;
+            flex: 1;
+            min-width: 200px;
+        }
+
+        input:focus {
+            border-color: #ec4899;
+            background-color: #1f1f23;
+        }
+
+        button {
+            padding: 9px 18px;
+            background-color: #db2777;
+            color: #ffffff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #f472b6;
+            color: #111111;
+        }
+
+        footer {
+            background-color: #000000;
+            color: #f9a8d4;
+            text-align: center;
+            padding: 12px;
+            font-size: 13px;
+            border-top: 1px solid #ec4899;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Student Notice Board</h1>
+        <p>Himadri | Roll No.: 2610990488 | Group G8</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>CSS Pseudo-Elements Demo</h2>
+            <p class="intro">
+                Pseudo-elements style specific parts of an element or insert content automatically using CSS without adding extra tags in HTML.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Lab Updates (Pseudo-Classes &amp; ::before / ::after)</h2>
+            <ul>
+                <li class="important">IWT Practical File Submission</li>
+                <li>SPC C Programming Lab Evaluation</li>
+                <li>CSS Selectors &amp; Box Model Quiz</li>
+                <li>Responsive Webpage Demo</li>
+            </ul>
+
+            <div class="form-row">
+                <input type="text" placeholder="Click here to test :focus state...">
+                <button type="button">Hover Me</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>1st Semester IWT Practical | Himadri (2610990488)</p>
+    </footer>
+
+</body>
+</html>
