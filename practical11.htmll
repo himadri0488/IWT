@@ -1,0 +1,133 @@
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Practical - Himadri</title>
+    <style>
+        /* Universal & Element Selectors (Full width, no empty sides) */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #111111;
+            color: #111111;
+            width: 100%;
+        }
+
+        /* ID Selector */
+        #header {
+            background-color: #000000;
+            color: #ff69b4;
+            text-align: center;
+            padding: 20px;
+            width: 100%;
+            border-bottom: 3px solid #db2777;
+        }
+
+        #header h1 {
+            font-size: 2rem; /* rem unit */
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        /* Class Selectors & Units */
+        .container {
+            width: 100%;
+            padding: 20px 25px;
+            background-color: #18181b;
+        }
+
+        .box {
+            width: 100%;
+            background-color: #fdf2f8;
+            border-left: 6px solid #db2777;
+            padding: 18px;
+            margin-bottom: 18px;
+        }
+
+        .box h2 {
+            font-size: 1.3em; /* em unit */
+            color: #9d174d;
+            text-decoration: underline;
+            margin-bottom: 10px;
+        }
+
+        p, li {
+            font-size: 15px; /* px unit */
+            line-height: 1.7;
+            text-align: justify;
+        }
+
+        ul {
+            margin-left: 22px;
+        }
+
+        .tag {
+            background-color: #111111;
+            color: #f472b6;
+            padding: 2px 6px;
+            font-weight: bold;
+        }
+
+        .quote {
+            font-style: italic;
+            text-align: center;
+            color: #831843;
+            margin-top: 10px;
+        }
+
+        footer {
+            width: 100%;
+            background-color: #000000;
+            color: #f9a8d4;
+            text-align: center;
+            padding: 12px;
+            font-size: 14px;
+            border-top: 2px solid #db2777;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="header">
+        <h1>CSS Practical</h1>
+        <!-- Inline CSS -->
+        <p style="color: #fbcfe8; font-size: 15px;">Name: Himadri | Roll No.: 2610990488 | Group G8</p>
+    </header>
+
+    <main class="container">
+        <section class="box">
+            <h2>CSS Types &amp; Selectors</h2>
+            <ul>
+                <!-- Inline CSS -->
+                <li style="color: #be185d; font-weight: bold;">Inline CSS: Written inside the tag using style.</li>
+                <li>Internal CSS: Written inside the &lt;style&gt; tag.</li>
+                <li>Selectors used: Universal (*), Element (body, p, li), ID (#header), and Class (.box, .tag).</li>
+            </ul>
+        </section>
+
+        <section class="box">
+            <h2>Colors, Units &amp; Typography</h2>
+            <p>
+                Uses black (#111111) and pink (#db2777, #fbcfe8) colors with units like
+                <span class="tag">px</span>, <span class="tag">%</span>, <span class="tag">em</span>, and
+                <span class="tag">rem</span>, plus spacing, alignment, and underline text styling.
+            </p>
+            <p class="quote">"Simple styling makes a webpage neat and readable."</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Himadri | Roll No.: 2610990488 | 1st Semester</p>
+    </footer>
+
+</body>
+</html>
+
