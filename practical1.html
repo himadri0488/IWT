@@ -1,0 +1,98 @@
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+Program: 
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Client-Server Architecture</title>
+    </head>
+    <body>
+        <h1>Client-Server Architecture</h1>
+        <p>
+            <h3>Components of Client Server Architecture</h3>
+            <ul>
+                <li>Client</li>
+                <li>Server</li>
+                <li>Network</li>
+                <li>Middleware</li>
+                <li>Database</li>
+                <li>User interface(UI)</li>
+                <li>Application Logic</li>
+            </ul><br>
+            <h3>How Client-Server Architecture Works</h3>
+<h4>How does your browser know what to show when you type in a URL?</h4>
+<h4>Or how does your Spotify app pull in your favorite playlist in seconds?</h4>
+It all comes down to how clients and servers talk to each other.<br>
+Let’s walk through it step by step.
+
+<br>
+<u>The Client Initiates a Request</u>: You (the client) perform an action like clicking a link, pressing “Send” on an email, or opening an app. That action triggers a request to a server.
+<br><br>
+<u>The Request Travels Over the Network</u>: This request usually in the form of an HTTP message is sent over the internet to a server’s IP address. Think of it like mailing a letter to a specific address.
+<br><br>
+<u>The Server Receives and Processes the Request</u>: The server listens on a specific port and handles incoming requests. It processes the data, runs logic, queries a database if needed, and prepares a response.
+<br><br>
+<u>The Server Sends Back a Response</u>: Once processing is done, the server sends the result back. This could be:<br>
+A webpage<br><br>
+Search results<br><br>
+A confirmation message<br><br>
+JSON data for a mobile app
+<br><br>
+The Client Displays the Response: The client receives the response and renders it on screen. What you see in your browser or app is the result of this back-and-forth.
+<br><br>
+
+<h4>Key Technologies Involved</h4>
+<br>
+Here are some of the technologies that enable this communication:<br><br>
+<b>HTTP/HTTPS</b>: The most common protocol used by browsers and web servers for communication.<br>
+<b>DNS (Domain Name System)</b>: Translates human-friendly domain names (like algomaster.io) into server IP addresses.<br>
+<b>TCP/IP</b>: The underlying protocol that ensures data packets are delivered reliably between client and server.<br>
+<b>Ports</b>: Servers listen on specific ports (like 80 for HTTP or 443 for HTTPS) to accept requests.<br>
+<h2>Types of Client-Server Architectures</h2><br>
+Client-server systems can vary significantly in complexity based on how many layers (or "tiers") are involved in processing and delivering data.<br>
+Let’s explore the most common models from the simplest one-tier setup to sophisticated, multi-tiered architectures used in large-scale applications.<br>
+<h2>1-Tier Architecture (Monolithic Model)</h2><br>
+In 1-tier architecture, everything—the user interface, business logic, and data storage—resides in a single layer. All operations are handled on the same machine or within the same application.<br>
+Example Use Cases:<br>
+Microsoft Excel<br>
+Personal finance tools that store and compute everything locally<br>
+Pros:<br>
+Simple to build and deploy<br>
+No network communication overhead<br>
+Cons:<br>
+Not scalable<br>
+No separation of concerns<br>
+Unsuitable for multi-user environments<br>
+Best suited for small, standalone, offline applications<br>
+<h2>2-Tier Architecture</h2><br>
+In a 2-tier architecture, the system is split into two parts:<br>
+The client, which handles the presentation layer (UI)<br>
+The server, which handles both the business logic and data storage<br>
+In a two-tier architecture, the client directly communicates with the server to send requests and receive responses. The server runs the logic and interacts with the database to return results.<br>
+<img src="2tier.png" alt="2 tier" height="250" width="300">
+Example Use Case:<br>
+A desktop application that connects directly to a central database to retrieve and display data.<br>
+Pros:<br>
+Simple and fast for a small number of users<br>
+Easy to implement<br>
+Cons:<br>
+Poor scalability as more clients are added<br>
+Performance bottlenecks on the server<br>
+Difficult to update logic across different clients<br>
+Suitable for internal tools or apps with a small user base and limited traffic.<br>
+<h2>3-Tier Architecture</h2><br>
+The 3-tier architecture introduces a dedicated Application Layer (also called the business logic layer) between the client and the data server.<br>
+This creates a clear separation of concerns and is the most commonly used architecture for modern web and enterprise applications.<br>
+<img src="3tier.jpg" alt="3 tier" height="200" width="300"><br>
+<h2>N-Tier Architecture</h2>
+N-tier architecture builds on the 3-tier model by adding specialized layers for specific responsibilities such as caching, load balancing, authentication, analytics, or API gateways.<br><br>
+Each layer focuses on one concern and communicates only with adjacent layers, enabling high modularity and scalability.<br><br>
+<img src="ntier.jpg" alt="ntier" width="250" height="250">
+  </p>
+    </body>
+</html>
+
+
+
+
+
+
