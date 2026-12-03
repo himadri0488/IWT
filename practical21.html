@@ -1,0 +1,170 @@
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+Program:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Tech &amp; Cultural Fest - Himadri</title>
+    <style>
+        /* Reset & Full Viewport Setup */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #111111;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+        }
+
+        header {
+            background-color: #000000;
+            border-bottom: 2px solid #ec4899;
+            padding: 16px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        header h1 {
+            color: #f472b6;
+            font-size: 22px;
+        }
+
+        header p {
+            color: #fbcfe8;
+            font-size: 13px;
+        }
+
+        /* Full-width Banner Picture */
+        .hero-box {
+            width: 100%;
+            height: 240px;
+            overflow: hidden;
+            border-bottom: 2px solid #db2777;
+        }
+
+        .hero-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Main Events Section */
+        main {
+            flex: 1;
+            width: 100%;
+            padding: 24px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .event-card {
+            flex: 1 1 300px;
+            max-width: 460px;
+            background-color: #1c1c21;
+            border: 1.5px solid #ec4899;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .event-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .event-body {
+            padding: 16px;
+        }
+
+        .event-body h2 {
+            color: #f9a8d4;
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .event-body p {
+            font-size: 14px;
+            color: #e5e7eb;
+            line-height: 1.5;
+        }
+
+        footer {
+            background-color: #000000;
+            color: #f9a8d4;
+            text-align: center;
+            padding: 12px;
+            font-size: 13px;
+            border-top: 1px solid #ec4899;
+        }
+
+        /* Mobile / Small Screen Adjustment */
+        @media (max-width: 600px) {
+            .hero-box {
+                height: 170px;
+            }
+
+            main {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Annual Campus Event 2026</h1>
+        <p>Himadri | Roll No.: 2610990488 | Group G8</p>
+    </header>
+
+    <!-- Picture 1: Event Banner -->
+    <div class="hero-box">
+        <picture>
+            <source media="(max-width: 100px)" srcset="images/banner.jpg">
+            <img src="image5.png" alt="College event stage and students">
+        </picture>
+    </div>
+
+    <main>
+        <!-- Picture 2: Technical Event Card -->
+        <article class="event-card">
+            <img src="image1.png" alt="Coding and web workshop session" loading="lazy">
+            <div class="event-body">
+                <h2>Web &amp; Coding Sprint</h2>
+                <p>Hands-on student coding session covering HTML, CSS layouts, and live project demos.</p>
+            </div>
+        </article>
+
+        <!-- Picture 3: Cultural Event Card -->
+        <article class="event-card">
+            <img src="image3.png" alt="Cultural evening performance" loading="lazy">
+            <div class="event-body">
+                <h2>Cultural Evening</h2>
+                <p>Music, dance, and group performances bringing students together after lab hours.</p>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>Himadri | Roll No.: 2610990488 | Group G8 • 1st Semester</p>
+    </footer>
+
+</body>
+</html>
+
+ 
