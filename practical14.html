@@ -1,0 +1,116 @@
+develop a responsive food menu or product catalogue using css flexbox for alignment,spacing,direction,wrapping,sizing
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Square One Menu - Himadri</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #111111;
+            color: #ffffff;
+            padding: 25px;
+        }
+
+        /* Header using Flexbox for alignment */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #ec4899;
+        }
+
+        header h1 {
+            color: #f472b6;
+            font-size: 24px;
+        }
+
+        header p {
+            color: #fbcfe8;
+            font-size: 14px;
+        }
+
+        /* Responsive Flex Container: row direction + wrapping + gap spacing */
+        .menu-grid {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 18px;
+        }
+
+        /* Flex Item sizing & vertical column layout */
+        .item-card {
+            flex: 1 1 240px;
+            max-width: 280px;
+            background-color: #1c1c21;
+            border: 1.5px solid #ec4899;
+            border-radius: 8px;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .item-card h2 {
+            font-size: 18px;
+            color: #f9a8d4;
+        }
+
+        .item-card p {
+            font-size: 13px;
+            color: #d1d5db;
+            line-height: 1.4;
+        }
+
+        .price {
+            font-size: 16px;
+            font-weight: bold;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Square One Food Court</h1>
+        <p>Chitkara University • Himadri (2610990488)</p>
+    </header>
+
+    <div class="menu-grid">
+        <div class="item-card">
+            <h2>Cheese Grilled Sandwich</h2>
+            <p>Toasted bread with melted cheese, veggies, and mint chutney.</p>
+            <div class="price">&#8377;90</div>
+        </div>
+
+        <div class="item-card">
+            <h2>Peri-Peri Fries</h2>
+            <p>Crispy golden fries tossed with spicy peri-peri seasoning.</p>
+            <div class="price">&#8377;80</div>
+        </div>
+
+        <div class="item-card">
+            <h2>Cold Coffee</h2>
+            <p>Chilled blended coffee topped with light foam.</p>
+            <div class="price">&#8377;75</div>
+        </div>
+
+        <div class="item-card">
+            <h2>Paneer Wrap</h2>
+            <p>Soft wrap filled with spiced paneer cubes and onions.</p>
+            <div class="price">&#8377;110</div>
+        </div>
+    </div>
+</body>
+</html>
+ 
