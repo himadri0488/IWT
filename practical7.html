@@ -1,0 +1,124 @@
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+Program
+
+<!DOCTYPE html>
+<html>
+<head>
+       <title>Student Registration Form</title>
+</head>
+<body>
+       <img src="chitkara-university-logo.png" alt="chitkara logo" width="200" height="100" align="right">
+     <h1>CHITKARA UNIVERSITY</h1>
+    <h2>Student Registration Form</h2>
+
+    <form>
+       <fieldset>
+
+        <!-- Full Name -->
+        <label>Full Name:</label>
+        <input type="text" name="fullname" size="50" placeholder="Enter your name" minlength="3" maxlength="30"
+               required>
+        <br><br>
+
+        <label>Father Name:</label>
+        <input type="text" name="fullname" size="50" placeholder="Enter name" minlength="3" maxlength="30"
+               required>
+        <br><br>
+
+        <label>Mother Name:</label>
+        <input type="text" name="fullname"  size="50" placeholder="Enter name" minlength="3" maxlength="30"
+               required>
+        <br><br>
+
+        <!-- Email -->
+        <label>Email:</label>
+        <input type="email" name="email"  size="50" placeholder="Enter your email"
+               required>
+        <br><br>
+
+        <!-- Phone Number -->
+        <label>Phone Number:</label>
+        <input type="tel" name="phone"  size="50" minlength="10" maxlength="10"
+               required>
+        <br><br>
+
+        <!-- Password -->
+        <label>Password:</label>
+        <input type="password" name="password"  size="50"
+               minlength="8" maxlength="20"
+               required>
+        <br><br>
+
+        <label>10th marks:</label>
+        <input type="number" name="10th marks"  size="50"
+               required>
+        <br><br>
+
+        <label>12th marks:</label>
+        <input type="number" name="12th marks"  size="50"
+               required>
+        <br><br>
+
+        <!-- Age -->
+        <label>Age:</label>
+        <input type="number" name="age"  size="50" min="16" max="60"
+               required>
+        <br><br>
+
+        <!-- Date of Birth -->
+        <label>Date of Birth:</label>
+        <input type="date" name="dob"  size="50" max="2010-12-31"
+               required>
+        <br><br>
+
+        <!-- Gender -->
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male" required> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+
+        <!-- Course -->
+        <label>Select Course:</label>
+        <select name="course" required>
+            <option value="">Choose a course</option>
+            <option>B.Tech CSE</option>
+            <option>BBA</option>
+            <option>BCA</option>
+            <option>B.Com</option>
+        </select>
+        <br><br>
+
+        <!-- Hobbies -->
+        <label>Hobbies:</label>
+        <input type="checkbox" name="hobbies" value="Reading"> Reading
+        <input type="checkbox" name="hobbies" value="Sports"> Sports
+        <input type="checkbox" name="hobbies" value="Music"> Music
+        <input type="checkbox" name="hobbies" value="painting"> painting
+        <input type="checkbox" name="hobbies" value="cooking"> cooking
+        <input type="checkbox" name="hobbies" value="sketching"> sketching
+        <br><br>
+
+        Residential Status:<br><br>
+            <input type="checkbox">dayscholar<br><br>
+            <input type="checkbox">hosteller<br><br>
+
+        <!-- Address -->
+        <label>Address:</label><br>
+        <textarea name="address" rows="4" cols="70"
+                  minlength="10" maxlength="200"
+                  placeholder="Enter your address"
+                  required></textarea>
+        <br><br>
+
+        <!-- Submit and Reset Buttons -->
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+
+      </fieldset>
+    </form>
+
+</body>
+</html>
+
