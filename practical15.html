@@ -1,0 +1,139 @@
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries
+Program:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus &amp; City News - Himadri</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Base font size in px so rem scales cleanly across screens */
+        html {
+            font-size: 16px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #111111;
+            color: #ffffff;
+            min-height: 100vh;
+            width: 100%;
+        }
+
+        /* Viewport width & rem units */
+        header {
+            background-color: #000000;
+            border-bottom: 2px solid #ec4899;
+            padding: 1.2rem 4vw;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        header h1 {
+            font-size: 1.6rem;
+            color: #f472b6;
+        }
+
+        header span {
+            font-size: 0.9rem;
+            color: #fbcfe8;
+        }
+
+        /* Percentage & viewport-based main container */
+        .news-container {
+            width: 92%;
+            min-height: 75vh;
+            margin: 1.5rem auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.2rem;
+        }
+
+        /* Relative em & % sizing */
+        .news-card {
+            flex: 1 1 30%;
+            background-color: #1c1c21;
+            border: 1px solid #ec4899;
+            border-radius: 6px;
+            padding: 1.1em;
+        }
+
+        .news-card h2 {
+            font-size: 1.2rem;
+            color: #f9a8d4;
+            margin-bottom: 0.5em;
+        }
+
+        .news-card p {
+            font-size: 0.95rem;
+            line-height: 1.5;
+            color: #e5e7eb;
+        }
+
+        /* Tablet Breakpoint (max-width: 900px) */
+        @media (max-width: 900px) {
+            html {
+                font-size: 15px;
+            }
+
+            .news-card {
+                flex: 1 1 45%;
+            }
+        }
+
+        /* Mobile Breakpoint (max-width: 600px) */
+        @media (max-width: 600px) {
+            html {
+                font-size: 14px;
+            }
+
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .news-container {
+                width: 95%;
+            }
+
+            .news-card {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Daily Campus &amp; Punjab News</h1>
+        <span>Himadri | Roll No: 2610990488</span>
+    </header>
+
+    <main class="news-container">
+        <article class="news-card">
+            <h2>Semester practical Submissions Open</h2>
+            <p>First-semester students are informed to submit their practical files of all subjects till december 15,2026</p>
+        </article>
+
+        <article class="news-card">
+            <h2>Square One announcement</h2>
+            <p>Snacks, sandwiches, and cold coffee will be avaialble only at midnight </p>
+        </article>
+
+        <article class="news-card">
+            <h2>Regional Weather &amp; Travel Update</h2>
+            <p>Pleasant morning weather continues across Patiala and Rajpura routes with normal local commute timing.</p>
+        </article>
+    </main>
+</body>
+</html>
