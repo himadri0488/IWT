@@ -1,0 +1,98 @@
+design a product/service card layout using margins,padding,border,backgrounds,width,height,and css box sizing property
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Study Services - Himadri</title>
+    <style>
+        /* Keep width and height exact including padding and border */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #111111;
+            color: #ffffff;
+            padding: 30px 15px;
+            min-height: 100vh;
+        }
+
+        .cards-row {
+            width: 100%;
+            text-align: center;
+        }
+
+        /* Product / Service Card */
+        .service-card {
+            display: inline-block;
+            vertical-align: top;
+            width: 310px;
+            min-height: 230px;
+            background-color: #1c1c21;
+            border: 2px solid #ec4899;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 12px;
+            text-align: left;
+        }
+
+        .service-card h2 {
+            color: #f472b6;
+            font-size: 19px;
+            margin-bottom: 10px;
+        }
+
+        .service-card p {
+            font-size: 14px;
+            line-height: 1.5;
+            color: #e5e7eb;
+            margin-bottom: 16px;
+        }
+
+        .price {
+            font-size: 18px;
+            font-weight: bold;
+            color: #fbcfe8;
+            margin-bottom: 14px;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            height: 38px;
+            line-height: 38px;
+            text-align: center;
+            background-color: #db2777;
+            color: #ffffff;
+            text-decoration: none;
+            border: 1px solid #f9a8d4;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cards-row">
+        <div class="service-card">
+            <h2>C Lab Notes &amp; Code</h2>
+            <p>Beginner-friendly C programs assignments for practice</p>
+            <div class="price">&#8377;149</div>
+            <a href="#" class="btn">View Notes</a>
+        </div>
+
+        <div class="service-card">
+            <h2>HTML &amp; CSS Templates</h2>
+            <p>Simple ideas for webpage layouts and style sheets</p>
+            <div class="price">&#8377;199</div>
+            <a href="#" class="btn">View Templates</a>
+        </div>
+    </div>
+
+</body>
+</html>
+
+  
